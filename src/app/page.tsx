@@ -24,12 +24,6 @@ export default function Home() {
       <main className="flex flex-1 flex-col">
         <TranslatorApp />
       </main>
-      <footer className="border-t border-zinc-200 px-6 py-3 text-xs text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
-        <div className="mx-auto max-w-5xl">
-          Audio is transcribed by your browser via the Web Speech API, which
-          sends audio to Google. Do not use with sensitive content.
-        </div>
-      </footer>
     </div>
   );
 }
